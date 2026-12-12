@@ -486,11 +486,11 @@ https://dainyjose.github.io/my-portfolio/
 Dev.to is where I share articles about my development journey, covering React Native, Android, Firebase Analytics, GA4, and practical lessons from building real-world applications.
 
 <!-- DEVTO:START -->
+- [Deep Linking in React Native: A Complete Guide to URL Schemes, App Links &amp; Authentication Callbacks](https://dev.to/dainyjose/deep-linking-in-react-native-a-complete-guide-to-url-schemes-app-links-authentication-callbacks-3m1e)
 - [I Built StackQuill: My Journey from Developer to Product Builder](https://dev.to/dainyjose/i-built-stackquill-my-journey-from-developer-to-product-builder-4bdh)
 - [Android System Back Button Closes the App After Upgrading to Target SDK 36 — React Native Fix](https://dev.to/dainyjose/android-system-back-button-closes-the-app-after-upgrading-to-target-sdk-36-react-native-fix-475g)
 - [Google Play Requires Android 16 &lpar;API Level 36&rpar; by August 31, 2026 — React Native Migration Guide](https://dev.to/dainyjose/google-play-requires-android-16-api-level-36-by-august-31-2026-react-native-migration-guide-1d51)
 - [From Learning to Implementation: My Journey with Firebase Analytics &amp; GA4](https://dev.to/dainyjose/from-learning-to-implementation-my-journey-with-firebase-analytics-ga4-1hjg)
-- [Mastering GA4 for Mobile Apps — From Events to Business Insights](https://dev.to/dainyjose/mastering-ga4-for-mobile-apps-from-events-to-business-insights-3n5l)
 <!-- DEVTO:END -->
 
 <p align="center"> <a href="https://dev.to/dainy_jose"> <img src="https://img.shields.io/badge/Read%20More%20Articles%20%E2%86%92-1a1b27?style=for-the-badge&logo=devdotto&logoColor=white" /> </a> </p>
